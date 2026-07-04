@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # File Organizer
 
 A simple, beginner-friendly Python CLI tool that automatically organizes files in a directory by their type.
@@ -148,3 +149,7 @@ Contributions are welcome! Feel free to submit issues or pull requests.
 ---
 
 *Built with Python for simple, effective file management.*
+=======
+# ai-file-organizer
+🧠 AI-powered file organizer using local LLM (Ollama) with smart categorization &amp; renaming
+>>>>>>> 551b5491073419d81a7c48fb17e41af82c07f1d7
